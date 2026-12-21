@@ -3,13 +3,13 @@
 Bu site, oyun henüz yayınlanmadan hazırlandı. Aşağıdaki maddeler mağaza
 başvurusundan **önce** tamamlanmalıdır. Hiçbiri uydurma bilgiyle doldurulmadı.
 
-## 1. AdMob (ertelendi)
-- [ ] AdMob hesabı açılacak, gerçek yayıncı kimliği (`pub-...`) alınacak.
-- [ ] `app-ads.txt` dosyası bu klasörün köküne eklenecek ve
-      `https://apartmanyoneticisi-games.github.io/app-ads.txt` adresinden
-      erişilebildiği doğrulanacak.
-      (Bu dosya **bilerek oluşturulmadı**; sahte yayıncı kimliği yazılmadı.)
-- [ ] AdMob panelinde uygulamanın geliştirici sitesi olarak bu adres tanımlanacak.
+## 1. AdMob
+- [x] AdMob hesabı açıldı; yayıncı kimliği `pub-2578222103819209` (AdMob panelinden).
+- [x] `app-ads.txt` kök dizine eklendi (satır AdMob yayıncı kimliğinden türetildi).
+- [ ] Canlıya alındıktan sonra `https://apartmanyoneticisi-games.github.io/app-ads.txt`
+      adresinden erişilebildiği doğrulanacak.
+- [ ] Oyun Play'de yayınlanınca AdMob'da uygulamalara mağaza bağlantısı eklenecek
+      ("Mağaza ekle"); uygulamanın geliştirici sitesi olarak bu adres tanımlanacak.
 - [ ] `privacy.html` 4. ve 6. bölümlerdeki "yayın öncesi tamamlanacak" kutuları
       gerçek SDK sürümü, reklam birimleri ve varsa mediation ağlarıyla doldurulacak.
 
